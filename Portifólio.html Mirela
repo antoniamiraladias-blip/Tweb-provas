@@ -1,0 +1,80 @@
+<!DOCTYPE html>  <html lang="pt-BR">  
+<head>  
+    <meta charset="UTF-8">  
+    <title>Portfólio - Mirela</title>  
+</head>  
+<body>  
+    <!-- Cabeçalho -->  
+    <header>  
+        <nav>  
+            <ul>  
+                <li><a href="#home">Home</a></li>  
+                <li><a href="#sobre">Sobre</a></li>  
+                <li><a href="#projetos">Meus Projetos</a></li>  
+                <li><a href="#tecnologias">Minhas Tecnologias</a></li>  
+                <li><a href="#rodape">Rodapé</a></li>  
+            </ul>  
+        </nav>  
+    </header>  <main>  
+    <!-- Seção Home -->  
+    <section id="home">  
+        <h1>Mirela</h1>  
+        <p>Olá! Meu nome é Mirela. Bem-vindo(a) ao meu portfólio.</p>  
+        <img src="https://via.placeholder.com/200" alt="Foto de Mirela">  
+    </section>  
+
+    <!-- Seção Sobre mim -->  
+    <section id="sobre">  
+        <h2>Mirela</h2>  
+        <p>Meu nome é <strong>Mirela</strong>, estou cursando <em>Informática</em> há quase   
+           <span>1 ano</span> e estudo no IFCE.</p>  
+        <img src="https://via.placeholder.com/300x150" alt="Imagem representativa">  
+    </section>  
+
+    <!-- Seção Meus Projetos -->  
+    <section id="projetos">  
+        <h2>Meus Projetos</h2>  
+
+        <h3>Projeto 1: Portfólio Interativo</h3>  
+        <p>Um site fictício com páginas interativas.</p>  
+        <a href="https://example.com/projeto1">Ver Projeto</a><br>  
+        <img src="https://via.placeholder.com/150" alt="Projeto 1">  
+
+        <h3>Projeto 2: ToDo App</h3>  
+        <p>Aplicativo fictício de lista de tarefas.</p>  
+        <a href="https://example.com/projeto2">Ver Projeto</a><br>  
+        <img src="https://via.placeholder.com/150" alt="Projeto 2">  
+
+        <h3>Projeto 3: Loja Virtual</h3>  
+        <p>Loja online fictícia para demonstração.</p>  
+        <a href="https://example.com/projeto3">Ver Projeto</a><br>  
+        <img src="https://via.placeholder.com/150" alt="Projeto 3">  
+    </section>  
+
+    <!-- Seção Minhas Tecnologias -->  
+    <section id="tecnologias">  
+        <h2>Minhas Tecnologias</h2>  
+        <ul>  
+            <li>  
+                <strong>HTML</strong>  
+                <p>Estrutura páginas web.</p>  
+            </li>  
+            <li>  
+                <strong>CSS</strong>  
+                <p>Responsável pelo design e estilos.</p>  
+            </li>  
+            <li>  
+                <strong>JavaScript</strong>  
+                <p>Adiciona interatividade às páginas.</p>  
+            </li>  
+        </ul>  
+    </section>  
+</main>  
+
+<!-- Rodapé -->  
+<footer id="rodape">  
+    <p> Mirela - Estudante de Informática no IFCE</p>  
+</footer>
+
+</body>  
+</html>
